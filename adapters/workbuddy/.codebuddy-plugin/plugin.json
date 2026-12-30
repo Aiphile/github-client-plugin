@@ -1,0 +1,8 @@
+{
+  "name": "github-client",
+  "version": "3.0.0",
+  "description": "GitHub 桌面客户端的通用插件：浏览 GitHub、中文翻译、下载管理、内置加速器控制（MCP stdio）",
+  "author": "Aiphile",
+  "license": "MIT",
+  "mcpServers": "./mcp.json"
+}

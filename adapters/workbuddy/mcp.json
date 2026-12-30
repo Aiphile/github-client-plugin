@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "github-client": {
+      "command": "node",
+      "args": ["__SERVER_PATH_ESC__"],
+      "env": {
+        "GH_CLIENT_API": "http://127.0.0.1:17892"
+      }
+    }
+  }
+}

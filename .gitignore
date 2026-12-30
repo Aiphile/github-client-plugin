@@ -1,0 +1,14 @@
+node_modules/
+rendered/
+*.log
+.env
+.env.*
+*.key
+*.pem
+*.p12
+secrets*
+keys.json
+credentials.json
+token*.txt
+.DS_Store
+Thumbs.db
