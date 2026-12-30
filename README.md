@@ -118,7 +118,7 @@ github-client/
 
 插件本身只是本地文件 + 你写进 harness 配置的一条 stdio 命令：**不装服务、不写注册表、不驻留后台进程**。卸载分三步，全部可逆/可核对：
 
-1. **清理生成的本机路径缓存**（endered/）：
+1. **清理生成的本机路径缓存**（endered/）：
    `node uninstall.mjs`
 2. **从 harness 配置里移除 github-client 项**：
    `node uninstall.mjs --config <你的 harness 配置文件>`
